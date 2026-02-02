@@ -1,6 +1,6 @@
-numberInt = int(input("Podaj liczbę całkowitą: "))
+number_int = int(input("Podaj liczbę całkowitą: "))
 
-if numberInt % 2 == 0:
-    print(f"Liczba {numberInt} jest parzysta.")
+if number_int % 2 == 0:
+    print(f"Liczba {number_int} jest parzysta.")
 else:
-    print(f"Liczba {numberInt} jest nieparzysta.")
+    print(f"Liczba {number_int} jest nieparzysta.")
